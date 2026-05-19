@@ -1,0 +1,15 @@
+# 编译生成的文件
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+
+# VSCode配置文件（可选，不提交到仓库）
+.vscode/
+
+# 临时文件
+*.log
+*.tmp
+*.swp
